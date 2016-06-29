@@ -3,9 +3,10 @@
 * [The Life of the Buddha](http://campuspress.yale.edu/lifeofthebuddha/)
 
 # Key Concepts and Issues
-## Annotation of Annotation
 ## Annotation Windows
-## Layers
+## Annotation Layers
+## Annotation of Annotation
+## Annotation Targeting Multiple Canvases
 ## Annotation Hierarchy
 
 # Embedding Mirador
