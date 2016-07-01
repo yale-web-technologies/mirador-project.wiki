@@ -12,6 +12,8 @@ You can add one or more "annotation window"s By selecting `Window` -> `Add annot
 
 Then you have multiple windows on the web page. You can resize them by dragging the borders or re-position them by dragging around the tabs.
 
+<img width="640" alt="windows_layout" src="https://cloud.githubusercontent.com/assets/86015/16528634/1025e4dc-3f8c-11e6-8b18-7417ee52a6b3.gif">
+
 # Constraints
 The slot menu lets you create multiple "core" windows and load different images in them but the Yale extension (as of July 2016) assumes there will be only one "image window". So the use of the slot menu is generally not encouraged, except for the single purpose of visually comparing two images.
 
