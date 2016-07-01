@@ -1,6 +1,11 @@
 # Overview
 This document aims to document mainly the "Yale extension" part of the [IIIF Mirador](https://github.com/IIIF/mirador) framework. For the core functionality, we will try to point to their user guide as it becomes available.
 
+# Windows Layout
+When the Mirador page loads, there's one default window for images (or pages/canvases).
+
+<img width="320" alt="mirador_one_window_640" src="https://cloud.githubusercontent.com/assets/86015/16527099/cf93c58c-3f82-11e6-9d95-f517aa4b7a32.png">
+
 # Constraints
 The slot menu lets you create multiple "core" windows and load different images in them but the Yale extension (as of July 2016) assumes there will be only one "image window". So the use of the slot menu is generally not encouraged, except for the single purpose of visually comparing two images.
 
