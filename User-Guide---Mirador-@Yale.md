@@ -6,6 +6,12 @@ When the Mirador page loads, there's one default window for images (or pages/can
 
 <img width="320" alt="mirador_one_window_640" src="https://cloud.githubusercontent.com/assets/86015/16527099/cf93c58c-3f82-11e6-9d95-f517aa4b7a32.png">
 
+You can add one or more "annotation window"s By selecting `Window` -> `Add annotation window`.
+
+<img width="320" alt="add_annotation_window" src="https://cloud.githubusercontent.com/assets/86015/16527769/bd7e6cae-3f86-11e6-970c-51dcf706796f.png">
+
+Then you have multiple windows on the web page. You can resize them by dragging the borders or re-position them by dragging around the tabs.
+
 # Constraints
 The slot menu lets you create multiple "core" windows and load different images in them but the Yale extension (as of July 2016) assumes there will be only one "image window". So the use of the slot menu is generally not encouraged, except for the single purpose of visually comparing two images.
 
