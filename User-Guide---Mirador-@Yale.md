@@ -14,6 +14,14 @@ Then you have multiple windows on the web page. You can resize them by dragging 
 
 <img width="640" alt="windows_layout" src="https://cloud.githubusercontent.com/assets/86015/16528634/1025e4dc-3f8c-11e6-8b18-7417ee52a6b3.gif">
 
+# Annotation Window
+
+## Annotating an annotation
+
+<img width="320" alt="annotate_anno_640" src="https://cloud.githubusercontent.com/assets/86015/16569896/345b85f2-420a-11e6-8220-ade3693a577b.png">
+
+To create an annotation on another annotation (as opposed to an annotation on a canvas fragment), select `Action` -> `Annotate` and an annotation editor will pop up.
+
 # Constraints
 The slot menu lets you create multiple "core" windows and load different images in them but the Yale extension (as of July 2016) assumes there will be only one "image window". So the use of the slot menu is generally not encouraged, except for the single purpose of visually comparing two images.
 
