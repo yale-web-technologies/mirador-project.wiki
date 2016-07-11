@@ -20,5 +20,8 @@ Issues in accessing the core from the embedding environment can be inferred from
 
 ## Style Override
 
+## Non-Core Concerns
+Embedding issues specific to "Yale" extensions are documented at [Hosting Mirador](https://github.com/yale-web-technologies/mirador-project/wiki/Hosting-Mirador).
+
 # Modification of the Core
 
