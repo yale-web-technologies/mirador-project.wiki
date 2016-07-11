@@ -4,6 +4,8 @@
 
 # Key Concepts and Issues
 ## Annotation Windows
+The Mirador core has a layout called `workspace` which can host multiple windows but the window is wired to host a canvas and is not resizable nor reposition-able. We attempted initally to create a new type of window for annotations inside the existing workspace but for the moment it seemed too risky so we then took the approach of embedding the Mirador instance of our own layout manager and create other types of windows outside the Mirador core. We are using a third-party library ([Golden Layout](https://www.golden-layout.com/)) to manage the windows.
+
 ## Annotation Layers
 ## Annotation of Annotation
 ## Annotation Targeting Multiple Canvases
