@@ -7,6 +7,7 @@
 ## Annotation Layers
 ## Annotation of Annotation
 ## Annotation Targeting Multiple Canvases
+## Annotation Ordering
 ## Annotation Hierarchy
 
 # Embedding Mirador
