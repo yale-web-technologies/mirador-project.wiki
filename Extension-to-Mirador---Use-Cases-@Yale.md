@@ -15,7 +15,7 @@ The Mirador core has a layout called `workspace` which can host multiple windows
 ## Annotation Shapes
 
 ### Wish List
-* A hybrid of the rectangle and the polygon so it is a polygon but lines snap 90 degrees vertical and horizontally -- useful for annotating documents (vs. pictures).
+* A hybrid of the rectangle and the polygon so it is a polygon but lines snap 90 degrees vertically and horizontally -- useful for annotating documents (vs. pictures).
 * To be able to close free-form shapes so the user can do mouse-over to the inside of the shape.
 * To be able to designate certain annotations to show/hide or be highlighted.
 * To be able to focus on one or more shapes programmatically and dim the rest of the canvas.
