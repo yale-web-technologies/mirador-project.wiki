@@ -2,7 +2,7 @@
 * [Ten Thousand Rooms](http://tenthousandrooms.yale.edu/)
 * [The Life of the Buddha](http://campuspress.yale.edu/lifeofthebuddha/)
 
-# Key Concepts and Issues
+# Use cases and Issues
 ## Annotation Windows
 The Mirador core has a layout called `workspace` which can host multiple windows but the window is wired to host a canvas and is not resizable nor reposition-able. We attempted initally to create a new type of window for annotations inside the existing workspace but for the moment it seemed too risky so we then took the approach of embedding the Mirador instance of our own layout manager and create other types of windows outside the Mirador core. We are using a third-party library ([Golden Layout](https://www.golden-layout.com/)) to manage the windows.
 
@@ -11,6 +11,14 @@ The Mirador core has a layout called `workspace` which can host multiple windows
 ## Annotation Targeting Multiple Canvases
 ## Annotation Ordering
 ## Annotation Hierarchy
+
+## Annotation Shapes
+
+### Wish List
+* A hybrid of the rectangle and the polygon so it is a polygon but lines snap 90 degrees vertical and horizontally -- useful for annotating documents (vs. pictures).
+* To be able to close free-form shapes so the user can do mouse-over to the inside of the shape.
+* To be able to designate certain annotations to show/hide or be highlighted.
+* To be able to focus on one or more shapes programmatically and dim the rest of the canvas.
 
 # Embedding Mirador
 We have taken the approach of embedding Mirador core as an HTML `div` element (as opposed to `iframe`). A demo site is set up at http://mirador-demo.iiif.yale.edu.
