@@ -45,6 +45,11 @@ Example:
 | admin_manifests | title | |
 | admin_manifests | url | |
 | admin_manifests | weight | |
+| admin_user_roles | netid | |
+| admin_user_roles | email | |
+| admin_user_roles | first_name | |
+| admin_user_roles | last_name | |
+| admin_user_roles | role | |
 
 ## How JavaScript Gets Parameters from Server
 
