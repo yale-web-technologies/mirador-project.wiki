@@ -19,7 +19,7 @@ The Mirador core has a layout called `workspace` which can host multiple windows
 * To be able to close free-form shapes so the user can do mouse-over to the inside of the shape.
 * To be able to designate certain annotations to show/hide or be highlighted.
 * To be able to focus on one or more shapes programmatically and dim the rest of the canvas.
-* Curves (e.g. Bezier)
+* Curves (e.g. Bézier)
 
 # Embedding Mirador
 We have taken the approach of embedding Mirador core as an HTML `div` element (as opposed to `iframe`). A demo site is set up at http://mirador-demo.iiif.yale.edu.
