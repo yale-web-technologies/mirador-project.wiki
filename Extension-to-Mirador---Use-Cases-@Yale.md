@@ -1,4 +1,4 @@
-# Faculty Projects
+# Research Projects
 * [Ten Thousand Rooms](http://tenthousandrooms.yale.edu/)
 * [The Life of the Buddha](http://campuspress.yale.edu/lifeofthebuddha/)
 
