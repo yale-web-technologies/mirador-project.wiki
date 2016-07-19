@@ -1,6 +1,5 @@
-# Research Projects
-* [Ten Thousand Rooms](http://tenthousandrooms.yale.edu/)
-* [The Life of the Buddha](http://campuspress.yale.edu/lifeofthebuddha/)
+# Demo
+A demo site is set up at http://mirador-demo.iiif.yale.edu.
 
 # Use Cases and Issues
 ## Annotation Windows
@@ -36,4 +35,8 @@ Embedding issues specific to "Yale" extensions are documented at [Hosting Mirado
 # Modification of the Core
 
 # Embedding Mirador
-We have taken the approach of embedding Mirador core as an HTML `div` element (as opposed to `iframe`). A demo site is set up at http://mirador-demo.iiif.yale.edu.
+We have taken the approach of embedding Mirador core as an HTML `div` element (as opposed to `iframe`). 
+
+# Projects at Yale
+* [Ten Thousand Rooms](http://tenthousandrooms.yale.edu/)
+* [The Life of the Buddha](http://campuspress.yale.edu/lifeofthebuddha/)
