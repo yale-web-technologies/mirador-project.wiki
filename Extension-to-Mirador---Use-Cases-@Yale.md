@@ -21,8 +21,9 @@ The Mirador core has a layout called `workspace` which can host multiple windows
 * To be able to focus on one or more shapes programmatically and dim the rest of the canvas.
 * Curves (e.g. Bézier)
 
-# Embedding Mirador
-We have taken the approach of embedding Mirador core as an HTML `div` element (as opposed to `iframe`). A demo site is set up at http://mirador-demo.iiif.yale.edu.
+# Extending Mirador
+
+Yale Extension has a repository at https://github.com/yale-web-technologies/yale-mirador. It contains the Mirador core as a Git submodule and has additional JavaScript and styles on top of the core.
 
 ## Accessing the Core
 Issues in accessing the core from the embedding environment can be inferred from the `MiradorProxy` code at https://github.com/yale-web-technologies/mirador_rails/blob/master/app/assets/javascripts/mirador_embed/mirador-proxy.js as we keep the interfacing code in this file.
@@ -34,3 +35,5 @@ Embedding issues specific to "Yale" extensions are documented at [Hosting Mirado
 
 # Modification of the Core
 
+# Embedding Mirador
+We have taken the approach of embedding Mirador core as an HTML `div` element (as opposed to `iframe`). A demo site is set up at http://mirador-demo.iiif.yale.edu.
