@@ -15,10 +15,16 @@ The annotation editor also has a dropdown menu for layer selection.
 
 ## Annotation of Annotation
 An annotation can annotate another annotation. The front-end needs a way to distinguish between the "traditional" annotations annotating a canvas fragment and the "new" annotations annotating other annotations. 
-The current kludge for that is to set the `["on"]["@type"]` field to `oa:Annotation` while the 
+The current kludge for that is to set the `annotation["on"]["@type"]` field to `oa:Annotation` while the 
 "traditional" annotation sets it to `oa:SpecificResource`.
 
 ## Annotation Targeting Multiple Canvases
+In many cases the word/sentence/paragraph/section which the user wants to annotate is scattered over multiple canvases.
+
+<img width="640" alt="anno_multiple_canvases" src="https://cloud.githubusercontent.com/assets/86015/16989584/c84ea87a-4e62-11e6-8bb2-f472d8a28a7e.png">
+
+We are implementing multiple `annotation["on"]` attributes for this problem.
+
 ## Annotation Ordering
 ## Annotation Hierarchy
 
