@@ -65,7 +65,7 @@ Then the user will create a "marker" annotation for each chapter and scene, e.g.
 Yale Extension has a repository at https://github.com/yale-web-technologies/yale-mirador. It contains the Mirador core as a Git submodule and has additional JavaScript and styles on top of the core.
 
 ## Accessing the Core
-Issues in accessing the core from the embedding environment can be inferred from the `MiradorProxy` code at https://github.com/yale-web-technologies/mirador_rails/blob/master/app/assets/javascripts/mirador_embed/mirador-proxy.js as we keep the interfacing code in this file.
+Some issues in accessing the core from the embedding environment may be inferred from the `MiradorProxy` code at https://github.com/yale-web-technologies/yale-mirador/blob/master/src/js/mirador-proxy.js as we try to limit the interfacing code in this file.
 
 ## Style Override
 
