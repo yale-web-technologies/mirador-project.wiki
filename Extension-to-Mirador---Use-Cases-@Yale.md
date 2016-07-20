@@ -6,7 +6,18 @@ A demo site is set up at http://mirador-demo.iiif.yale.edu.
 The Mirador core has a layout called `workspace` which can host multiple windows but the window is wired to host a canvas and is not resizable nor reposition-able. We attempted initally to create a new type of window for annotations inside the existing workspace but for the moment it seemed too risky so we then took the approach of embedding the Mirador instance of our own layout manager and create other types of windows outside the Mirador core. We are using a third-party library ([Golden Layout](https://www.golden-layout.com/)) to manage the windows.
 
 ## Annotation Layers
+Annotations are required to belong to a single layer in Yale extensions. The endpoint supports an additional method to facilitate the scheme:
+```
+getLayers() // returns an array of all available layers
+```
+
+The annotation editor also has a dropdown menu for layer selection.
+
 ## Annotation of Annotation
+An annotation can annotate another annotation. The front-end needs a way to distinguish between the "traditional" annotations annotating a canvas fragment and the "new" annotations annotating other annotations. 
+The current kludge for that is to set the `["on"]["@type"]` field to `oa:Annotation` while the 
+"traditional" annotation sets it to `oa:SpecificResource`.
+
 ## Annotation Targeting Multiple Canvases
 ## Annotation Ordering
 ## Annotation Hierarchy
