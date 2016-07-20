@@ -69,9 +69,15 @@ Some issues in accessing the core from the embedding environment may be inferred
 
 ## Style Override
 
-# Modification of the Core
+## Modification of the Core
+We had to modify the IIIF Mirador core code in our fork to make it work with our system. 
+Hopefully these modified features will be implemented in the core in the near future.
 
-# Embedding Mirador
+* Image window (annotation overlay) checks annotations for its type and skips "annotations of annotations" for associating paper.js shapes with them.
+* The image window subscribes to `ANNOTATION_FOCUSED` event and pan/zoom to the selected annotation and highlight it.
+* Access `.sp-cancel` element only when it exists (breaks when annotationCreation is false.) -- this is probably a bug rather than a missing feature.
+
+## Embedding Mirador
 We have taken the approach of embedding Mirador core as an HTML `div` element (as opposed to `iframe`). 
 
 # Projects at Yale
