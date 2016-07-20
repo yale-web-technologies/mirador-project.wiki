@@ -26,6 +26,8 @@ In many cases the word/sentence/paragraph/section which the user wants to annota
 We are implementing multiple `annotation["on"]` attributes for this problem.
 
 ## Annotation Ordering
+To persist the change in order (in an annotation list) that happens from the client, the endpoint (and the client) has to support either saving a list (vs. individual annotations) or a method that specifically re-orders annotations in a list.
+
 ## Annotation Hierarchy
 
 ## Annotation Shapes
