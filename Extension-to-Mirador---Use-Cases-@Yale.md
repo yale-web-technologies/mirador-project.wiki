@@ -64,10 +64,19 @@ Then the user will create a "marker" annotation for each chapter and scene, e.g.
 
 Yale Extension has a repository at https://github.com/yale-web-technologies/yale-mirador. It contains the Mirador core as a Git submodule and has additional JavaScript and styles on top of the core.
 
+## Embedding Mirador
+We have taken the approach of embedding Mirador core as an HTML `div` element (as opposed to `iframe`). 
+
+### JavaScript
+The fact that jQuery is embedded in the core causes issues when embedding it to other systems that includes
+jQuery, e.g., Ruby on Rails, Drupal, etc.
+
+### CSS
+We had to override some styles defined in Mirador to make it work with the embedding system. See
+https://github.com/yale-web-technologies/yale-mirador/blob/master/src/css/mirador.less.
+
 ## Accessing the Core
 Some issues in accessing the core from the embedding environment may be inferred from the `MiradorProxy` code at https://github.com/yale-web-technologies/yale-mirador/blob/master/src/js/mirador-proxy.js as we try to limit the interfacing code in this file.
-
-## Style Override
 
 ## Modification of the Core
 We had to modify the IIIF Mirador core code in our fork to make it work with our system. 
@@ -76,9 +85,6 @@ Hopefully these modified features will be implemented in the core in the near fu
 * Image window (annotation overlay) checks annotations for its type and skips "annotations of annotations" for associating paper.js shapes with them.
 * The image window subscribes to `ANNOTATION_FOCUSED` event and pan/zoom to the selected annotation and highlight it.
 * Access `.sp-cancel` element only when it exists (breaks when annotationCreation is false.) -- this is probably a bug rather than a missing feature.
-
-## Embedding Mirador
-We have taken the approach of embedding Mirador core as an HTML `div` element (as opposed to `iframe`). 
 
 # Projects at Yale
 * [Ten Thousand Rooms](http://tenthousandrooms.yale.edu/)
