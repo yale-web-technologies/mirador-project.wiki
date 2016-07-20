@@ -29,6 +29,27 @@ We are implementing multiple `annotation["on"]` attributes for this problem.
 To persist the change in order (in an annotation list) that happens from the client, the endpoint (and the client) has to support either saving a list (vs. individual annotations) or a method that specifically re-orders annotations in a list.
 
 ## Annotation Hierarchy
+The latest Mirador provides sidebar menu for ranges (of canvases) defined in the manifest. Sometimes the user needs a similar concept for annotations inside a single canvas. For example, a large mural painting represents a story and the researcher wants to organize parts of the painting as chapters, scenes, etc. 
+
+One way to deal with it is to define a parent-child relationship between annotations. For the short term we have determined that approach is too complicated and instead tried to use tags to facilitate this. For example, we are using a JSON definition that looks like the following for a parser code to parse. 
+```
+[
+  [
+    { "label": "Chapter 1", "tag" : "chapter1" },
+    { "label": "Chapter 2", "tag" : "chapter2" },
+    { "label": "Chapter 3", "tag" : "chapter3" },
+    ...
+  ],
+  [
+    { "label": "Scene 1", "tag" : "scene1" },
+    { "label": "Scene 2", "tag" : "scene2" },
+    { "label": "Scene 3", "tag" : "scene3" },
+    ...
+  ]
+]
+```
+
+Then the user will create a "marker" annotation for each chapter and scene, e.g., create one, set the content as "Chapter 1, Scene 1" and add tags "chapter1 scene1", and all annotations (transitively) annotating that annotation will be parsed to belong to that scene.
 
 ## Annotation Shapes
 
