@@ -37,3 +37,7 @@ http://mirador.lotb.yale.edu
 * Hosted in Amazon EC2 cloud
 * It's a [Loris](https://github.com/loris-imageserver/loris) server configured to store image files on Amazon S3.
 
+## Useful Links
+* IIIF: http://iiif.io
+* Awesome IIIF: https://github.com/IIIF/awesome-iiif
+* Mirador: http://projectmirador.org/
