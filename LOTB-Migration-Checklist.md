@@ -62,6 +62,8 @@ The following are steps/checklists for each component. It isn’t crucial but fo
 * Current platform: Heroku
 * Database: PostgreSQL (but should be no problem being another relational DB, e.g. MySQL)
   * There are some red herrings (obsolete fields) in configuration data - can be discussed later.
+* Manifest: https://s3.amazonaws.com/images.lifeofthebuddha.yale.edu/manifests/LOTB.json 
+  * It has to be modified to reflect the new URL of the image server and to be downloadable by this application.
 * Authentication: CAS or Google - only need to be authenticated in order to add/edit/delete annotations from the app.
 
 ## Mirador
