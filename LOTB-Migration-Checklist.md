@@ -74,6 +74,7 @@ The following are steps/checklists for each component. It isn’t crucial but fo
 
 ## Annotation Server
 * Location: http://mirador-annotations-lotb.herokuapp.com 
+* Source code: https://github.com/yale-web-technologies/mirador-annotations
 * Framework: Ruby on Rails
 * Database: PostgreSQL
 * Search feed
